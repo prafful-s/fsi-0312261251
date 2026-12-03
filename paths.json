@@ -1,15 +1,14 @@
 {
   "mappings": [
-    "/content/we-healthcare/language-masters/en:/",
-    "/content/we-healthcare/language-masters/en/:/en/",
-    "/content/we-healthcare/configuration:/.helix/config.json",
-    "/content/we-healthcare/metadata:/metadata.json",
-    "/content/we-healthcare/redirects:/redirects.json",
-    "/content/we-healthcare/graphql:/graphql.json",
-    "/content/we-healthcare/placeholders:/placeholders.json"
+    "/content/trehan/fsi-20261203-182123/language-masters/en:/",
+    "/content/trehan/fsi-20261203-182123/language-masters/en/:/en/",
+    "/content/trehan/fsi-20261203-182123/configuration:/.helix/config.json",
+    "/content/trehan/fsi-20261203-182123/metadata:/metadata.json",
+    "/content/trehan/fsi-20261203-182123/redirects:/redirects.json",
+    "/content/trehan/fsi-20261203-182123/placeholders:/placeholders.json"
   ],
   "includes": [
-    "/content/we-healthcare/",
-    "/content/dam/we-healthcare/"
+    "/content/trehan/fsi-20261203-182123/",
+    "/content/dam/trehan/fsi-20261203-182123/"
   ]
 }
